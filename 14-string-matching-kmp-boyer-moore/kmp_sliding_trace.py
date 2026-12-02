@@ -7,8 +7,8 @@ The pattern is drawn under the text, with P[0] aligned to T[i-j],
 so it slides right whenever the alignment (i-j) grows.
 The compared character is shown in [brackets].
 """
-T = "gogooogbgobgogbgogogobgob"
-P = "gobgob"
+T = "aabbbaababbbabbabab"
+P = "ababb"
 CELL = 3                      # width of one character cell
 
 

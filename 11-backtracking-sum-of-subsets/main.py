@@ -2,8 +2,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-m = 528
-weights = [44, 132, 220, 308, 352]
+m = 45
+weights = [15,20,22,23]
 n = len(weights)
 
 # 1-indexed so w[k] is the k-th item; sentinel at the end for w[k+1] when k == n

@@ -3,9 +3,9 @@ from fractions import Fraction
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle
 
-p = [39, 45, 12, 22, 25, 23]
-w = [3, 4, 2, 6, 7, 8]
-m = 17
+p = [26,17,13,19]
+w = [7,5,4,6]
+m = 9
 n = len(p)
 
 
